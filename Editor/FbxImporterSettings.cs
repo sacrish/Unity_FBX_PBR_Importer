@@ -3,9 +3,11 @@ using UnityEngine;
 [System.Serializable]
 public class FbxImporterSettings : ScriptableObject
 {
-    public string prefixModel = "SM_ SKM_ SK_";
+    public string prefixStaticModel = "SM_";
+    public string prefixSkeletalModel = "SKM_ SK_";
     public string prefixTex = "T_ TEX_";
     public string prefixMat = "M_ MAT_ Material_";
+    public bool autoAddMissingPrefixes = true;
 
     public string suffixBaseColor = "_Color _C _BaseColor _Diffuse _Albedo _D _Main _Diff";
     public string suffixMetal = "_Metalness _Metallic _M _Metal";

@@ -1,4 +1,12 @@
 using UnityEngine;
+using System.Collections.Generic;
+
+[System.Serializable]
+public class CustomShaderTextureProperty
+{
+    public string propertyName = "";
+    public string textureSuffixes = "";
+}
 
 [System.Serializable]
 public class ShaderImporterConfig : ScriptableObject
@@ -20,4 +28,7 @@ public class ShaderImporterConfig : ScriptableObject
     public string switchNormal = "_UseNormalMap";
     public string switchAO = "_UseAoMap";
     public string switchEmissive = "_UseEmissiveMap";
+
+    // Custom texture channels. Both fields must be filled before auto matching is used.
+    public List<CustomShaderTextureProperty> customProperties = new List<CustomShaderTextureProperty>();
 }
